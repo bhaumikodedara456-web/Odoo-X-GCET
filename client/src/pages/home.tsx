@@ -1,3 +1,4 @@
+import * as React from "react";
 import { useMemo, useState } from "react";
 import { Link, Switch, Route, useLocation } from "wouter";
 import { motion, AnimatePresence } from "framer-motion";
